@@ -47,7 +47,7 @@ These rules shape the whole design:
 - **The user decides.** Every fix asks first. There is one exception, "Hold bad downloads", and it only works after the user has switched it on.
 - **Every fix can be undone**, except "Delete for good", which says so.
 - **It is honest.** It never says "virus" or "safe", gives no made-up score, and never shows an unfinished check as clean.
-- **It stays on the PC.** No account, no tracking, no update check. The program has no code that sends anything over the network.
+- **Files stay on the PC.** No account, no tracking, no update check. Sniffles goes online for one thing, to look up programs in Microsoft's list. Section 7 says what Microsoft can see then, and how to switch it off.
 
 ## 2. How it works, in short
 
