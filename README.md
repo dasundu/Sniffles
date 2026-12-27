@@ -8,6 +8,14 @@ Is your PC feeling a bit under the weather? Sniffles is a free, open-source Wind
 
 It does not replace an antivirus. It looks for the places malware hides and the tricks it uses to start itself, which an antivirus can miss when the files are new.
 
+## Download
+
+Get the setup file from the [latest release](https://github.com/dasundu/Sniffles/releases/latest). It needs 64-bit Windows 10 (version 1809 or newer) or Windows 11, and an administrator to install it.
+
+Windows will probably say **Windows protected your PC**, because the setup isn't signed yet. If you got it from the page above, click **More info**, then **Run anyway**. To be sure it's the same file, compare its SHA-256 with the one on that page.
+
+This is an early version. It has been used on very few PCs so far, so please [say so](https://github.com/dasundu/Sniffles/issues) if something looks wrong.
+
 ## Check a file before you open it
 
 Most infections start with a download that isn't what it says it is: a cracked game, a "free" version of paid software, a file from a hacked friend. Drop a file or folder on the window, or right-click it and choose **Check with Sniffles**. It looks without opening anything and answers with **Good, it's the real one**, **Nothing wrong that I can see**, **I don't know this one** or **Don't open this**, and says why. It notices:
