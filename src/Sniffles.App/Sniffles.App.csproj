@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>Sniffles</AssemblyName>
+    <RootNamespace>Sniffles.App</RootNamespace>
+    <StartupObject>Sniffles.App.Program</StartupObject>
+    <ApplicationIcon>Sniffles.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- ThemeMode (the Windows 11 look, light and dark) is still marked experimental in WPF. -->
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Sniffles.ico" />
+    <ProjectReference Include="..\Sniffles.Core\Sniffles.Core.csproj" />
+  </ItemGroup>
+</Project>

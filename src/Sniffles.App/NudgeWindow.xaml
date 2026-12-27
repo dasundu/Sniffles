@@ -1,0 +1,18 @@
+<Window x:Class="Sniffles.App.NudgeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:app="clr-namespace:Sniffles.App"
+        Title="Sniffles" Icon="/Sniffles.ico" Width="440" SizeToContent="Height" WindowStyle="None" ResizeMode="NoResize" FontFamily="{StaticResource Body}" FontSize="14"
+        ShowInTaskbar="False" ShowActivated="False" Topmost="True" WindowStartupLocation="Manual">
+    <DockPanel Margin="20,18,20,20">
+        <app:Mascot x:Name="Face" DockPanel.Dock="Left" Width="68" Height="68" Margin="0,2,18,0" VerticalAlignment="Top"/>
+        <StackPanel>
+            <TextBlock x:Name="Heading" FontFamily="{StaticResource Display}" FontSize="18" FontWeight="SemiBold" TextWrapping="Wrap"/>
+            <TextBlock x:Name="Body" TextWrapping="Wrap" Margin="0,5,0,0" LineHeight="20"/>
+            <StackPanel Orientation="Horizontal" Margin="0,16,0,0">
+                <Button x:Name="MoreButton" Content="Tell me more" Click="OnMore" Style="{StaticResource Primary}" Margin="0,0,10,0"/>
+                <Button x:Name="OkButton" Content="Got it" Click="OnOk" Style="{StaticResource Quiet}"/>
+            </StackPanel>
+        </StackPanel>
+    </DockPanel>
+</Window>
